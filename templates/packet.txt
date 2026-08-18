@@ -47,7 +47,7 @@ applications/packets/C/<日期>-<公司>-<岗位简称>.txt   ← <60 不推荐�
 二、打招呼语（Boss / 聊天首条）
 ==============================
 【Final】
-（按 profile Final 格式）
+（按 profile / greeting.md 项目/场景 Final：在{项目/场景}中我担任{角色}，负责{具体工作}，帮前司{价值/结果}。看到贵司{岗位}岗，我能把这段经验用在{帮你做的1-2件事}上。无明确项目时用 legacy 句式）
 以下是我的作品集，欢迎查阅：
 {profile.portfolio}
 

@@ -81,4 +81,4 @@ status + 优先级目录 A/B/C + 确认前禁止提交
 
 ## Greeting
 
-Follow profile Final 格式 + portfolio block. No salary in greeting.
+Follow `templates/greeting.md`: **preferred Chinese Final** = 项目/场景句式（在{项目/场景}中我担任{角色}…），then portfolio block when `profile.portfolio` is set. Legacy「您好，本人约{years}年…」only as fallback. Body 80–180 chars (hard max ~220), facts only. No salary in greeting.
